@@ -1,0 +1,18 @@
+.DS_Store
+
+# Java
+backend/target/
+*.class
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Environment
+.env
+*.local
+
+# IDE
+.idea/
+.vscode/

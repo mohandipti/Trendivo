@@ -1,0 +1,22 @@
+name: trendivo-backend
+
+services:
+  backend:
+    build:
+      context: .
+    environment:
+      MONGODB_URI: mongodb://mongo:27017/trendivo
+    ports:
+      - "8080:8080"
+    depends_on:
+      - mongo
+
+  mongo:
+    image: mongo:7
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+
+volumes:
+  mongo-data:
